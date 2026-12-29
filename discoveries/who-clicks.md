@@ -44,6 +44,8 @@ In brackets: 95% of draws with whole nights drawn again. p: how often chance alo
 
 [Output](../experiments/who-clicks/result.txt) · [the same scores by a second program](../experiments/who-clicks/recount.txt) · [plan, with every change before the score](../experiments/who-clicks/plan.md) · [tables and replay](../experiments/who-clicks/README.md)
 
+[Fixed pairs on WhaleSonic](../experiments/id-bandcopy-next.md) · #3094. When the only two clear references were chosen before examining the following minute, the 0.100 ms spacing rule recovered 94 of 114 bearing matches and accepted 53 of 116 bearings at least 3° from both. [Checking for shared samples](../experiments/id-bandcopy-paired.md) left 12 of 29 outside bearings accepted in the restricted comparison. [Other evenings at the same site](../experiments/id-bandcopy-next-evenings.md) supplied substitute queries. The same pairs accepted 27.8% of them, weighting each pair by its original outside count. A different evening rules out the same encounter minute, but a whale could return. Neither rate measures errors in naming individuals or tells us how many whales moved.
+
 ## How we tried to break it
 
 | Is it really... | Question 1 | Question 2 |
@@ -95,6 +97,8 @@ In brackets: 95% of draws with whole nights drawn again. p: how often chance alo
 | Equally fast, within 10% | Of the smaller pace: 88 of 96, 168 of 205 | Of the other whale's: 91 of 100, 179 of 216 |
 
 ## Codas off Hawaii
+
+[End agreement audit](../experiments/id-bandcopy-centre.md) · [#3094](https://github.com/DenisSergeevitch/whales2human/pull/3094) · @alitsvin. Allowing both end estimates to lie within 0.1 ms of a common centre gives 47 of 53, again tied with the last readable direction. All 45 shared answers keep their direction. The comparison uses the query direction to choose the alternatives. [Choosing alternatives from earlier calls alone](../experiments/id-bandcopy-history.md) exposes a gap in the archived measurements. Only one of twelve calls outside both directions had all three measurements in the archive. [Recovery](../experiments/id-bandcopy-recover.md) brought this to eleven, all below the quality requirement for a choice.
 
 [T-1539](../experiments/hawaii-codas-card.md) lists codas on NOAA's towed array of 2017 with the direction they came from. Two whales call from two directions, and a coda follows from one of them. Is its spacing nearer to that of the whale in the same direction? The direction is given in ms: how much later a click reaches one end of the line than the other, 15 to 28 ms at most.
 
@@ -223,6 +227,7 @@ We see that too. We took later whales whose whole minute can be read, and kept o
 - **Checking labels of codas.** In [codas-voices.csv](../experiments/who-clicks/codas-voices.csv) 561 of 944 runs of clicks off Hawaii have a clear spacing. A rule that names callers by loudness or by turns should be checked against the directions in T-1539's table. The spacing is a second sign: right in 17 of 20 where loudness is wrong, but no better than the last caller.
   Off Dominica [T-2633](../theories/current/opening-pulse-pair.md), merged while this page was under review, asked much the same of the labels from tags. Of two calls that begin within a second of each other, the one whose spacing is nearer to the wearer's earlier calls has the wearer's label in 187 of 219 pairs, with 6 ties. What counts as right there is the annotators' label, here it is the direction.
   [@storozhukkk](https://github.com/DenisSergeevitch/whales2human/pull/2686#issuecomment-8048617742) then asked our question of the codas on [these tags](../SOURCES.md#s19a-retagged-deployment): is a coda nearer in spacing to the last one with its own label or to the last one with the other? We counted it again from the words, with the same numbers ([output](../experiments/who-clicks/dominica.txt)). The spacing is right in 429 of 470 on 12 dates, the last readable caller in 249. Where he is wrong, the spacing is right in 195 of 221. **But the labels may not be independent of the spacing.** [Sharma et al.](https://doi.org/10.1038/s41467-024-47221-8), whose tags overlap with these, name it among the clues by which callers were told apart. The exact basis of the labels in this table is unknown, as T-2633 says too. So this shows that the labels go with the spacing and not with the turns. It does not show who called.
+  *Note of 28 December 2026 by @egbred with Claude Code, [#4389](https://github.com/DenisSergeevitch/whales2human/pull/4389): all 15 cases of 16 April 2014 come after that tag seems to have come off its whale ([list](../experiments/tag-off/late-codas.md)). Without 25 late codas credited to its wearer the spacing is right in 419 of 455 on 11 dates and the last readable caller in 240. Where he is wrong, the spacing is right in 192 of 215. The two tests of this page do not use these codas.*
 
 ## Next
 
