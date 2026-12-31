@@ -177,6 +177,16 @@ def recount(own, reported):
     return max_error, before_after
 
 
+def index_issues(issues, shift):
+    rows = {}
+    for row in issues:
+        key = (row["group"], row["b"], row["issue_row"])
+        if key in rows:
+            raise ValueError(f"Duplicate issue at shift {shift} ms: {key}")
+        rows[key] = row
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pressure", type=Path)
@@ -185,7 +195,7 @@ def main():
     source = load_sources(args.pressure)
     evidence = json.loads(args.cases.read_text(encoding="utf-8"))
     for shift in (0, -20_000, 20_000):
-        rows = {(r["group"], r["b"], r["issue_row"]): r for r in evidence["issues"][str(shift)]}
+        rows = index_issues(evidence["issues"][str(shift)], shift)
         own = reconstruct(source, shift)
         assert rows.keys() == own.keys(), (shift, len(rows), len(own))
         for key, entry in own.items():
